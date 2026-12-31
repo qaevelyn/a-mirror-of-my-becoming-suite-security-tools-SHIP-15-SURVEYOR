@@ -1,0 +1,1 @@
+{"entries":[{"value":"evelyn.caro.cloud@gmail.com","rule":"EMAIL","reason":"Public contact address intentionally published in the ship LICENSE and LICENSE-COMMERCIAL.md."},{"value":"contact@example.com","rule":"EMAIL","reason":"EXAMPLE — sample value inside tools/pii/allowlist.example.json; not a real address."}]}

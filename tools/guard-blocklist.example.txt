@@ -1,0 +1,7 @@
+# EXAMPLE deny list — copy to tools/guard-blocklist.txt in your repo and customize.
+# One glob-style pattern per line, matched lowercase against repo paths.
+# Lines starting with # are comments. Samples — keep what fits, delete the rest:
+*.pem
+*.env
+*private*
+_drafts/*
