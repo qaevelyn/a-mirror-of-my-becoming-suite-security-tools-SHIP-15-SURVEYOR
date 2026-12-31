@@ -1,3 +1,5 @@
+<img width="1560" height="460" alt="ship15-surveyor-lockup-2026-12-28" src="https://github.com/user-attachments/assets/c868ef9d-5253-4085-aee6-a86202e92196" />
+
 # A Mirror of My Becoming™ Ship 15 — The Surveyor™
 
 **The fleet security toolkit — every hull inspected before it sails.**
@@ -22,6 +24,8 @@ This README is the manual for the cargo. It names each tool, what it does, and h
 Owner: Evelyn Caro (qaevelyn) — https://qaevelyn.github.io
 License: AGPL-3.0-or-later (`LICENSE`) for the tools · CC BY-NC-ND 4.0 for this README's prose · commercial licensing: `LICENSE-COMMERCIAL.md`
 Status: the tools this repo carries. Files are idempotent: existing in place, appended, never renamed.
+
+<img width="1344" height="768" alt="ship15-surveyor-lockup" src="https://github.com/user-attachments/assets/0ae650eb-2450-48bc-a1cf-72234cfd5a01" />
 
 ## The instruction set (Ida B. Wells standard)
 
