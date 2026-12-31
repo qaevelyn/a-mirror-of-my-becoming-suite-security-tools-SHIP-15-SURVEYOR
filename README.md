@@ -2,10 +2,6 @@
 
 **The fleet security toolkit — every hull inspected before it sails.**
 
-Owner: Evelyn Caro (qaevelyn) — https://qaevelyn.github.io
-License: AGPL-3.0-or-later (`LICENSE`) for the tools · CC BY-NC-ND 4.0 for this README's prose · commercial licensing: `LICENSE-COMMERCIAL.md`
-Status: the tools this repo carries. Files are idempotent: existing in place, appended, never renamed.
-
 ## What this ship is
 
 The Surveyor™ is the fleet's inspection. It is the security tooling built with AI after the AWS cloud security curriculum, and it is what every hull is checked against before it sails: nothing personal rides, secrets are caught at the gate, and the inspection receipts sail with the cargo — `SHA256SUMS` and a manifest in every bundle.
@@ -22,6 +18,10 @@ This README is the manual for the cargo. It names each tool, what it does, and h
 | `tools/mirror_guard.py` + `lexicon.json` + `doi_ledger.json` | The content-integrity gate — lexicon sweep, first-use ™, DOI ledger. | run against the corpus; the two data files travel with the tool |
 | `tools/py_preflight.py` | Environment hardening for the scanners — named failures, no silent tracebacks, no wedge. | run before the scanners in a session |
 | `tools/history/privacy_rewrite_p2.sh` | The surgical privacy rewrite, one pass — executed once in October 2026 under owner GO. **Cargo as a runbook, not a scheduled run.** Read it fully before any re-run. | read the header; do not run without the owner's word |
+
+Owner: Evelyn Caro (qaevelyn) — https://qaevelyn.github.io
+License: AGPL-3.0-or-later (`LICENSE`) for the tools · CC BY-NC-ND 4.0 for this README's prose · commercial licensing: `LICENSE-COMMERCIAL.md`
+Status: the tools this repo carries. Files are idempotent: existing in place, appended, never renamed.
 
 ## The instruction set (Ida B. Wells standard)
 
