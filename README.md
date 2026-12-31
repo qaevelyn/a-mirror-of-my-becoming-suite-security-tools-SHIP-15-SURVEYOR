@@ -4,7 +4,7 @@
 
 Owner: Evelyn Caro (qaevelyn) — https://qaevelyn.github.io
 License: AGPL-3.0-or-later (`LICENSE`) for the tools · CC BY-NC-ND 4.0 for this README's prose · commercial licensing: `LICENSE-COMMERCIAL.md`
-Status: the ruled cargo of the bundle. Files are idempotent: existing in place, appended, never renamed.
+Status: the tools this repo carries. Files are idempotent: existing in place, appended, never renamed.
 
 ## What this ship is
 
@@ -12,7 +12,7 @@ The Surveyor™ is the fleet's inspection. It is the security tooling built with
 
 This README is the manual for the cargo. It names each tool, what it does, and how to run it. It says what is **in** the bundle and what is **referenced, not redistributed** — the receipts and the audit record live in the owner's provenance repo, as evidence, and are not cargo here.
 
-## The cargo — the ruled IN set
+## The tools this repo carries
 
 | Tool | What it does | How to run it |
 |---|---|---|
@@ -36,8 +36,8 @@ This README is the manual for the cargo. It names each tool, what it does, and h
 
 ## What is referenced, not redistributed
 
-The inspection receipts — the drift receipt for the scanner family, the gate-installation runs, the red-team record of the November–December verification pass, the audit reports — are **evidence, not cargo**. They live in the owner's provenance repo and are referenced here by name; they are not redistributed in this bundle. The spread's "What the inspection covers" tells that story; this README says where the story's receipts live.
+The inspection receipts — the drift receipt for the scanner family, the gate-installation runs, the red-team record of the November–December verification pass, the audit reports — are **evidence, not cargo**. They live in the owner's provenance repo and are referenced here by name; they are not redistributed here. The spread's "What the inspection covers" tells that story; this README says where the story's receipts live.
 
 ## Integrity
 
-`SHA256SUMS` is regenerated over the final ruled file set only — never hand-edited, never covering ruled-out files. `MANIFEST.md` lists the ruled-in cargo with its origin. This bundle is committed and pushed only as the owner's last step, once the listed set is final and this README is aligned to the house instruction style used by the other ship repos.
+`SHA256SUMS` is regenerated over the final ruled file set only — never hand-edited, never covering ruled-out files. `MANIFEST.md` lists the ruled-in cargo with its origin. This repo is pushed once the listed set is final and this README is aligned to the house instruction style used by the other ship repos.
